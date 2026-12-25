@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+private/
+reports/
+*.log
+*.csv
+*.eml
+*.json
+!examples/**
