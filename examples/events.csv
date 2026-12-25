@@ -1,0 +1,5 @@
+timestamp,event_id,host,actor,member,group
+2026-10-12T10:07:00+10:00,4732,PC-1,alex,sam,Administrators
+2026-10-12T02:35:00+10:00,4728,DC-1,taylor,riley,Domain Admins
+2026-10-12T11:40:00+10:00,4732,PC-2,taylor,morgan,Staff
+2026-10-12T12:30:00+10:00,4738,DC-1,alex,sam,
